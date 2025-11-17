@@ -1,0 +1,60 @@
+/* src/main.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Button Components */
+  .btn {
+    @apply px-4 py-3 cursor-pointer transition duration-200 font-medium;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white hover:opacity-70;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-primary hover:bg-gray-100;
+  }
+
+  /* Form Components */
+  .form-input {
+    @apply w-full px-5 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+
+  .form-select {
+    @apply w-full px-5 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+
+  .form-label {
+    @apply text-xs uppercase block mb-1 font-light;
+  }
+
+  /* Card Components */
+  .card {
+    @apply border border-gray-300 rounded p-8 md:p-12 bg-white;
+  }
+
+  .feature-card {
+    @apply flex items-start space-y-8;
+  }
+
+  /* Layout Components */
+  .section-container {
+    @apply container mx-auto px-4;
+  }
+
+  .grid-responsive {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-8;
+  }
+
+  /* Navigation */
+  .nav-link {
+    @apply text-sm transition duration-200;
+  }
+
+  /* Social Media */
+  .social-icon {
+    @apply block hover:opacity-80 transition duration-200 w-8 h-8;
+  }
+}

@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SASS Ebook Landing Page</title>
+    <!-- Tailwind CSS -->
+    <link href="/src/main.css" rel="stylesheet" />
+    <!-- AOS Library for animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </head>
+  <body class="font-sans overflow-x-hidden">
+    <!-- HEADER: Navbar -->
+    <header>
+      <nav class="py-4 md:py-6 lg:py-12">
+        <div
+          class="section-container flex flex-col lg:flex-row justify-center lg:justify-between items-center"
+        >
+          <!-- Logo -->
+          <div class="logo mb-4 lg:mb-0">
+            <img
+              src="/src/img/logo.svg"
+              alt="logo"
+              class="w-24 sm:w-38 md:w-52 lg:w-36"
+            />
+          </div>
+
+          <!-- Text: only visible on large screens -->
+          <div class="sass-ebook hidden lg:block">
+            <p class="text-xs md:text-sm lg:text-base text-dark">
+              SASS-EBOOK _______
+            </p>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- SECTION: Hero -->
+    <section class="hero-section">
+      <div class="section-container">
+        <div class="text-center mb-4 md:mb-8">
+          <h1
+            class="text-4xl sm:text-5xl md:text-5xl lg:text-6xl font-bold leading-snug md:leading-tight lg:leading-tight mb-2 sm:mb-1 md:mb-4"
+          >
+            Not Sure How to Optimize?
+          </h1>
+          <h1
+            class="text-4xl sm:text-6xl md:text-5xl lg:text-6xl font-bold leading-snug md:leading-tight lg:leading-tight"
+          >
+            Get Expert Tips from Talia Wolf
+          </h1>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 pb-12 md:pb-16"
+        >
+          <div class="hero-product-introduction">
+            <div data-aos="fade-up" data-aos-duration="2000">
+              <img src="/src/img/img2.png" alt="hero-image" class="w-full" />
+            </div>
+            <div
+              class="text-sm md:text-sm lg:text-300 mt-10 md:mt-6 font-thin"
+              data-aos="fade-right"
+              data-aos-duration="3000"
+            >
+              <p class="mb-3 md:mb-4">
+                Everyone always talks about optimization, but most SaaS
+                marketers don't know where to begin. (Hint: it's not all about
+                tweaking button colors or adding a drop shadow to your
+                headline.)
+              </p>
+              <p class="mb-3 md:mb-4">
+                <span class="font-bold"
+                  >Now, you can optimize like a bonafide expert</span
+                >
+                with expert tips from Talia Wolf, Unbounce, and ActiveCampaign.
+                Learn how to identify the four biggest problems on SaaS landing
+                pages today, and get the official checklist to make sure your
+                client campaigns are high-converting.
+              </p>
+            </div>
+          </div>
+          <div
+            class="card"
+            data-aos="fade-down"
+            data-aos-easing="linear"
+            data-aos-duration="1500"
+          >
+            <h2 class="text-lg md:text-xl font-light text-center mb-4 md:mb-6">
+              Get Your Free Guide
+            </h2>
+            <form action="" method="post" class="space-y-3 md:space-y-4">
+              <div>
+                <label class="form-label text-xs md:text-sm" for="fname"
+                  >First Name</label
+                >
+                <input
+                  type="text"
+                  name="firstname"
+                  id="fname"
+                  class="form-input py-2 md:py-3"
+                />
+              </div>
+
+              <div>
+                <label class="form-label text-xs md:text-sm" for="lname"
+                  >Last Name</label
+                >
+                <input
+                  type="text"
+                  name="lastname"
+                  id="lname"
+                  class="form-input py-2 md:py-3"
+                />
+              </div>
+
+              <div>
+                <label class="form-label text-xs md:text-sm" for="email"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  name="useremail"
+                  id="email"
+                  class="form-input py-2 md:py-3"
+                />
+              </div>
+
+              <div>
+                <label class="form-label text-xs md:text-sm" for="company-type"
+                  >What type of company do you work for? *</label
+                >
+                <select
+                  name="companytype"
+                  id="company-type"
+                  class="form-select py-2 md:py-3"
+                >
+                  <option value="8928068">SaaS and Technology</option>
+                  <option value="8928070">E-Commerce</option>
+                  <option value="8928072">Digital Marketing Agency</option>
+                  <option value="8928074">
+                    Financial Services &amp; Insurance
+                  </option>
+                  <option value="8928076">Communications &amp; Media</option>
+                  <option value="8928078">Real Estate</option>
+                  <option value="8928080">Travel</option>
+                  <option value="8928082">Coaching</option>
+                  <option value="8928084">Student</option>
+                  <option value="8928086">Other</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="form-label text-xs md:text-sm" for="business-size"
+                  >Business Size</label
+                >
+                <select
+                  name="businesssize"
+                  id="business-size"
+                  class="form-select py-2 md:py-3"
+                >
+                  <option value="8928088">1-5</option>
+                  <option value="8928090">6-10</option>
+                  <option value="8928092">11-50</option>
+                  <option value="8928094">51-100</option>
+                  <option value="8928096">101-500</option>
+                  <option value="8928098">501-1000</option>
+                  <option value="8928100">1001-5000</option>
+                  <option value="8928102">5000+</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="form-label text-xs md:text-sm" for="company-name"
+                  >company name</label
+                >
+                <input
+                  type="text"
+                  name="company"
+                  id="company-name"
+                  class="form-input py-2 md:py-3"
+                />
+              </div>
+
+              <div class="flex items-start space-x-2">
+                <input
+                  type="checkbox"
+                  id="subcribe"
+                  checked="checked"
+                  class="mt-1"
+                />
+                <label class="text-xs uppercase" for="subcribe">
+                  I have read and agree to
+                  <a href="#" class="text-primary">Unbounce's Privacy Policy.</a
+                  >*
+                </label>
+              </div>
+
+              <div>
+                <label class="form-label text-xs md:text-sm">
+                  I would like to Opt-In to receive email communications from
+                  Unbounce. *
+                </label>
+                <div class="flex items-center space-x-4">
+                  <div class="flex items-center">
+                    <input
+                      type="radio"
+                      name="email-opt"
+                      id="yes"
+                      value="Yes"
+                      class="mr-2"
+                    />
+                    <label class="text-xs uppercase" for="yes">YES</label>
+                  </div>
+                  <div class="flex items-center">
+                    <input
+                      type="radio"
+                      name="email-opt"
+                      id="no"
+                      value="NO"
+                      class="mr-2"
+                    />
+                    <label class="text-xs uppercase" for="no">NO</label>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-full py-3 md:py-4">
+                Submit
+              </button>
+
+              <p class="text-xxs text-gray-600 mt-3 md:mt-4 leading-tight">
+                By opting-in, you expressly consent and authorize Unbounce to
+                send you email communication regarding relevant content,
+                products, and services. Unbounce will share the information you
+                provide with the following partners, who will use your
+                information for similar purposes: ActiveCampaign and GetUpLift.
+                You further authorize Unbounce to pass your information to
+                ActiveCampaign and GetUpLift for these purposes.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+      <hr class="border-gray-300" />
+    </section>
+
+    <!-- SECTION: Product Feature -->
+    <section class="py-6 md:py-8 lg:py-16">
+      <div class="product-features">
+        <div class="section-container">
+          <!-- Heading Area -->
+          <div
+            class="text-center mb-6 md:mb-8 lg:mb-16"
+            data-aos="fade-up"
+            data-aos-duration="3000"
+          >
+            <h2 class="text-4xl md:text-2xl lg:text-3xl xl:text-xxl font-bold">
+              The Optimization Guide That Gets
+            </h2>
+            <br />
+            <h2 class="text-4xl md:text-2xl lg:text-3xl xl:text-xxl font-bold">
+              You More Conversions
+            </h2>
+
+            <p class="text-1xl md:text-lg lg:text-lg font-light mt-3 md:mt-4">
+              Hitting publish isn't the end of your job—it's just the beginning.
+              Learn how to diagnose and optimize any low-converting landing page
+              to help it reach its full potential.
+            </p>
+          </div>
+
+          <!-- Grid Section -->
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 lg:gap-12 items-center py-6 md:py-8 lg:py-16"
+            data-aos="zoom-in"
+            data-aos-duration="3000"
+          >
+            <div class="features-items space-y-4 md:space-y-6 lg:space-y-8">
+              <!-- Feature 1 -->
+              <div
+                class="feature-card flex flex-col items-center text-center md:items-start md:text-left md:flex-row"
+              >
+                <div
+                  class="features-img md:mr-4 shrink-0 mt-3 md:mt-4 lg:mt-8 flex justify-center md:justify-start"
+                >
+                  <img
+                    src="/src/img/img3.png"
+                    alt="Fix Underperforming Pages"
+                    class="w-15 h-15 md:w-12 md:h-12 lg:w-15 lg:h-15 object-contain"
+                  />
+                </div>
+                <div
+                  class="features-text mt-3 md:mt-0 max-w-md mx-auto md:mx-0"
+                >
+                  <p
+                    class="text-xl md:text-lg lg:text-xl font-bold mb-1 md:mb-2"
+                  >
+                    Fix Underperforming Pages
+                  </p>
+                  <p class="text-sm md:text-sm font-light leading-snug">
+                    Identify and solve the most common issues that cause leaky
+                    landing pages, including making sure the right visitors are
+                    coming to your page, and that your user experience is
+                    providing a frictionless conversion.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Feature 2 -->
+              <div
+                class="feature-card flex flex-col items-center text-center md:items-start md:text-left md:flex-row"
+              >
+                <div
+                  class="features-img md:mr-4 shrink-0 mt-3 md:mt-4 lg:mt-8 flex justify-center md:justify-start"
+                >
+                  <img
+                    src="/src/img/img4.png"
+                    alt="Optimize Like a SaaS Expert"
+                    class="w-15 h-15 md:w-12 md:h-12 lg:w-15 lg:h-15 object-contain"
+                  />
+                </div>
+                <div
+                  class="features-text mt-3 md:mt-0 max-w-md mx-auto md:mx-0"
+                >
+                  <p
+                    class="text-xl md:text-lg lg:text-xl font-bold mb-1 md:mb-2"
+                  >
+                    Optimize Like a SaaS Expert
+                  </p>
+                  <p class="text-sm md:text-sm font-light leading-snug">
+                    We’ve distilled Talia’s career-spanning advice into
+                    easy-to-follow, actionable steps. Covering everything from
+                    message hierarchies to impression testing, you can reference
+                    and repeat this process for every new landing page you
+                    create.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Feature 3 -->
+              <div
+                class="feature-card flex flex-col items-center text-center md:items-start md:text-left md:flex-row"
+              >
+                <div
+                  class="features-img md:mr-4 shrink-0 mt-3 md:mt-4 lg:mt-8 flex justify-center md:justify-start"
+                >
+                  <img
+                    src="/src/img/img5.png"
+                    alt="Create Customer-Centric Campaigns"
+                    class="w-15 h-15 md:w-12 md:h-12 lg:w-15 lg:h-15 object-contain"
+                  />
+                </div>
+                <div
+                  class="features-text mt-3 md:mt-0 max-w-md mx-auto md:mx-0"
+                >
+                  <p
+                    class="text-xl md:text-lg lg:text-xl font-bold mb-1 md:mb-2"
+                  >
+                    Create Customer-Centric Campaigns
+                  </p>
+                  <p class="text-sm md:text-sm font-light leading-snug">
+                    Find out how to get inside the heads of your visitors with
+                    emotional targeting and deeper customer research. No more
+                    guesswork—you’ve got neuroscience and psychology on your
+                    side!
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Artwork -->
+            <div
+              class="features-artworks order-first md:order-last hidden md:block"
+            >
+              <img
+                src="/src/img/img6.png"
+                alt="product features artworks"
+                class="w-full max-w-md md:max-w-3xl mx-auto"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-gray-300" />
+    </section>
+
+    <!-- SECTION: User Testimonial -->
+    <section>
+      <div class="user-testimonial-section bg-white py-24">
+        <div class="container mx-auto px-4 max-w-6xl">
+          <!-- Desktop Layout -->
+          <div class="hidden md:grid md:grid-cols-12 md:gap-5 md:items-start">
+            <!-- Profile Image - Left Side (2 columns) -->
+            <div class="col-span-2">
+              <div class="user-profile">
+                <img
+                  src="/src/img/img7.png"
+                  alt="Testimonial by Simmonds"
+                  class="w-48"
+                />
+              </div>
+            </div>
+
+            <!-- Content Area - Right Side (10 columns) -->
+            <div class="col-span-10">
+              <!-- Testimonial Text -->
+              <div class="testimonial-caption mb-6">
+                <p class="text-2xl font-light leading-relaxed">
+                  "There are a lot of resources out there about SaaS marketing
+                  and creating landing pages that convert. But I've never seen
+                  one this in-depth and packed with actionable insight. From
+                  psychology to copywriting—Talia covers it all."
+                </p>
+              </div>
+
+              <!-- User Info -->
+              <div class="user-testimonial-infor flex flex-col items-start">
+                <p class="text-lg font-extrabold">
+                  Ross Simmonds,
+                  <br /><span class="font-normal"
+                    >Founder of Foundation Marketing</span
+                  >
+                </p>
+                <div class="user-testimonial-company-logo mt-4">
+                  <img
+                    src="/src/img/img8.png"
+                    alt="user testimonial company"
+                    class="w-32"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Layout -->
+          <div class="md:hidden space-y-6">
+            <!-- Testimonial Text - Top -->
+            <div class="testimonial-caption">
+              <p class="text-xl font-medium leading-relaxed">
+                "There are a lot of resources out there about SaaS marketing and
+                creating landing pages that convert. But I've never seen one
+                this in-depth and packed with actionable insight. From
+                psychology to copywriting Talia covers it all."
+              </p>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="flex items-center gap-4">
+              <!-- Profile Image - Left -->
+              <div class="user-profile flex-shrink-0">
+                <img
+                  src="/src/img/img7.png"
+                  alt="Testimonial by Simmonds"
+                  class="w-32"
+                />
+              </div>
+
+              <!-- User Info - Right -->
+              <div class="user-testimonial-infor flex-grow">
+                <div class="flex flex-col">
+                  <p class="text-lg font-extrabold">
+                    Ross Simmonds,
+                    <span class="font-normal"
+                      >Founder of Foundation Marketing</span
+                    >
+                  </p>
+                  <div class="user-testimonial-company-logo mt-2">
+                    <img
+                      src="/src/img/img8.png"
+                      alt="user testimonial company"
+                      class="w-24"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr class="border-gray-300" />
+    </section>
+
+    <!-- SECTION: Brought to You By -->
+    <section>
+      <div
+        class="py-10 md:py-14 lg:py-24"
+        data-aos-anchor-placement="center-center"
+        data-aos-duration="3000"
+      >
+        <div class="section-container">
+          <!-- Bigger heading on mobile -->
+          <h3 class="text-xl sm:text-2xl md:text-3xl font-light text-center">
+            Brought to You By
+          </h3>
+
+          <div
+            class="flex flex-col md:flex-row items-center justify-around py-8 md:py-10 lg:py-12 space-y-8 md:space-y-0"
+          >
+            <!-- Image 1 -->
+            <div class="brand">
+              <img
+                src="/src/img/img9.png"
+                alt="Partner brand"
+                class="w-38 sm:w-56 md:w-64"
+              />
+            </div>
+
+            <div
+              class="plus-sign text-4xl md:text-5xl lg:text-6xl font-light hidden sm:block"
+            >
+              +
+            </div>
+
+            <!-- Image 2 -->
+            <div class="brand">
+              <img
+                src="/src/img/img10.png"
+                alt="Partner brand"
+                class="w-38 sm:w-56 md:w-64"
+              />
+            </div>
+
+            <div
+              class="plus-sign text-4xl md:text-5xl lg:text-6xl font-light hidden sm:block"
+            >
+              +
+            </div>
+
+            <!-- Image 3 -->
+            <div class="brand">
+              <img
+                src="/src/img/img11.png"
+                alt="Partner brand"
+                class="w-38 sm:w-56 md:w-64"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Get the Guide -->
+    <section>
+      <div class="bg-primary text-white text-center py-8 md:py-12 lg:py-16">
+        <div class="section-container">
+          <h3 class="text-base md:text-lg lg:text-xl font-light mb-4 md:mb-6">
+            Get the Roadmap to Optimize Any SaaS Landing Page
+          </h3>
+          <button
+            class="btn btn-secondary text-xs md:text-sm lg:text-base px-6 py-3 md:px-8 md:py-4"
+          >
+            Let's Get the Guide!
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 md:py-6 lg:py-8">
+      <div class="section-container">
+        <div
+          class="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6 lg:gap-8 items-center"
+        >
+          <div class="md:col-span-6 lg:col-span-4">
+            <div
+              class="flex flex-col md:flex-row items-center md:space-x-3 lg:space-x-4 space-y-3 md:space-y-0"
+            >
+              <div class="website-brands">
+                <img
+                  src="/src/img/logo.svg"
+                  alt="logo"
+                  class="max-w-full h-5 md:h-6 lg:h-8"
+                />
+              </div>
+              <div class="copyright">
+                <p
+                  class="text-xs md:text-sm lg:text-base font-[10] text-center md:text-left"
+                >
+                  © Unbounce All rights reserved.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="md:col-span-6 lg:col-span-8 flex flex-col md:flex-row justify-center md:justify-end items-center space-y-3 md:space-y-0 md:space-x-6 lg:space-x-10"
+          >
+            <!-- Policies -->
+            <div class="policy-security">
+              <ul class="flex space-x-3 md:space-x-4 lg:space-x-6">
+                <li>
+                  <a
+                    href="#"
+                    class="nav-link text-xs md:text-base lg:text-base underline"
+                    >Security Policy</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="nav-link text-xs md:text-base lg:text-base underline"
+                    >Terms of Service</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="social-media flex space-x-3 md:space-x-4">
+              <a href="#"
+                ><img
+                  src="/src/img/Social Media Icon/facebook.png"
+                  class="social-icon w-5 h-5 md:w-6 md:h-6 hidden sm:block"
+              /></a>
+              <a href="#"
+                ><img
+                  src="/src/img/Social Media Icon/instagram.png"
+                  class="social-icon w-5 h-5 md:w-6 md:h-6 hidden sm:block"
+              /></a>
+              <a href="#"
+                ><img
+                  src="/src/img/Social Media Icon/X.png"
+                  class="social-icon w-5 h-5 md:w-6 md:h-6 hidden sm:block"
+              /></a>
+              <a href="#"
+                ><img
+                  src="/src/img/Social Media Icon/tiktok.png"
+                  class="social-icon w-5 h-5 md:w-6 md:h-6 hidden sm:block"
+              /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
